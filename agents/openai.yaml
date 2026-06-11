@@ -1,0 +1,7 @@
+interface:
+  display_name: "Competitive Research"
+  short_description: "Generate UI pattern reports from Mobbin and Inspire."
+  brand_color: "#2563EB"
+  default_prompt: "Use $competitive-research to research web UI patterns for AI agent clarification cards."
+policy:
+  allow_implicit_invocation: true
